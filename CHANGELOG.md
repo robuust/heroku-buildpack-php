@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### CHG
+
+- Dependabot can open up to 10 version update PRs per ecosystem in the Robuust fork. Major updates stay separate.
 
 ## [v294] - 2026-07-31
 
